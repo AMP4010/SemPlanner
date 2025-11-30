@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSE Semester Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>CSE Semester Planner</h1>
+
+<div class="container">
+
+    <div class="controls-panel">
+
+        <div class="control-sections-grid">
+
+            <div class="control-section">
+                <h3>1. Core Courses</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="CS201" checked disabled> CS 201: Data Structures</label>
+                    <label><input type="checkbox" value="CS202" checked disabled> CS 202: Operating Systems</label>
+                    <label><input type="checkbox" value="CS203" checked disabled> CS 203: Compiler Design</label>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <h3>2. ECE Electives</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="ECE210" class="elective-ece"> ECE 210: Digital Logic</label>
+                    <label><input type="checkbox" value="ECE220" class="elective-ece"> ECE 220: Signals & Systems</label>
+                    <label><input type="checkbox" value="ECE230" class="elective-ece"> ECE 230: Circuit Theory</label>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <h3>3. SST Electives</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" value="SST101" class="elective-sst"> SST 101: Human Psychology</label>
+                    <label><input type="checkbox" value="SST102" class="elective-sst"> SST 102: Modern Economics</label>
+                    <label><input type="checkbox" value="SST103" class="elective-sst"> SST 103: Political Science</label>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <h3>4. Preferences</h3>
+                <div class="checkbox-group">
+                    <label><input type="radio" name="preference" value="none" checked> No Preference</label>
+                    <label><input type="radio" name="preference" value="mornings"> Prefer Mornings</label>
+                    <label><input type="radio" name="preference" value="afternoons"> Prefer Afternoons</label>
+                </div>
+            </div>
+
+        </div>
+        <div class="button-group">
+            <button id="solve-button">Find Timetables</button>
+            <button id="reset-button">Reset</button>
+        </div>
+    </div>
+
+    <div class="schedule-output hidden">
+        <div class="schedule-nav">
+            <h3>Your Generated Schedule</h3>
+            <div class="nav-controls">
+                <button id="prev-solution" disabled>&lt; Prev</button>
+                <span id="solution-status"></span>
+                <button id="next-solution" disabled>Next &gt;</button>
+            </div>
+        </div>
+
+        <p id="error-message"></p>
+
+        <table id="schedule-grid">
+        </table>
+    </div>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
